@@ -1,0 +1,1 @@
+Detailed guidance on how to add a new example can be found in the [GRChombo wiki](https://github.com/GRChombo/GRChombo/wiki/Adding-an-example)
