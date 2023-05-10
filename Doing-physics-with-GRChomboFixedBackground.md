@@ -17,3 +17,6 @@ This section contains the following:
 
 4. A description of how to make a new Example and/or Source code
   * [[Adding an example|Adding an example]]
+
+
+For some extra details and tips on updating your branches, optimisation and convergence testing, see the wiki on [Doing physics with GRChombo](https://github.com/GRChombo/GRChombo/wiki/Doing-physics-with-GRChombo).
