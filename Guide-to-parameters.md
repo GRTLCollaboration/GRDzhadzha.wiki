@@ -66,10 +66,10 @@ For more information on GRChombo's implementation of the Berger-Rigoutsos AMR al
 * `nan_check` is a bool, and usually set to 1 to make sure the code checks for instabilities and exits normally. You may wish to turn this off (ie, set it to 0) for debugging or for final (well-tested) production runs, but it is strongly advised during development.
 
 ## Initial Data parameters
-* `scalar_mass` = $M \mu$ is the scalar field mass, as a function of the BH mass $M$.
+* `scalar_mass` = $M \mu$ sets the ratio between the scalar field mass, $\mu$, and the mass of the BH $M$.
 * `scalar_amplitude` is the initial the amplitude of the field
-* `bh_mass' is the mass of the BH, usually set to 1.
-* `bh_velocity` in the case of a boosted BH is the velocity of the boost, in units of c.
+* `bh_mass' is the mass of the BH, $M$, usually set to 1.
+* `bh_velocity` in the case of a boosted BH, is the velocity of the boost, in units of c.
 * `bh_spin` is the BH spin in the case of a Kerr metric.
 
 ## Diagnostic extraction parameters
