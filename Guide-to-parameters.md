@@ -8,7 +8,7 @@ This is done by passing the -check_params flag i.e. by running something like th
 
 `mpiexec /path/to/exec.ex /path/to/params.txt -check_params`
 
-Note that the checks mostly just ensure that the simulation will run and in particular don't tell you if you are doing something very inefficient with regard to the parallelisation of the run. More detailed information about load balancing using the grid parameters is provided on the [[performance optimisation | Performance optimisation]] page. These parameters are essential for using computing time efficiently, so this is highly recommended reading!
+Note that the checks mostly just ensure that the simulation will run and in particular don't tell you if you are doing something very inefficient with regard to the parallelisation of the run. More detailed information about load balancing using the grid parameters is provided on the GRChombo [performance optimisation](https://github.com/GRChombo/GRChombo/wiki/Performance-optimisation) page. These parameters are essential for using computing time efficiently, so this is highly recommended reading!
 
 # Updating parameters during a run
 
