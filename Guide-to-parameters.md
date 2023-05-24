@@ -68,7 +68,7 @@ For more information on GRChombo's implementation of the Berger-Rigoutsos AMR al
 ## Initial Data parameters
 * `scalar_mass` = $M \mu$ sets the ratio between the scalar field mass, $\mu$, and the mass of the BH $M$.
 * `scalar_amplitude` is the initial the amplitude of the field
-* `bh_mass' is the mass of the BH, $M$, usually set to 1.
+* `bh_mass` is the mass of the BH, $M$, usually set to 1.
 * `bh_velocity` in the case of a boosted BH, is the velocity of the boost, in units of c.
 * `bh_spin` is the BH spin in the case of a Kerr metric.
 
@@ -80,8 +80,10 @@ It is possible to calculate these quantities while the code is running and store
 ### For volume integrals
 The extraction parameters smaller than 
 * `inner_r`
+
 and larger than 
 * `outer_r` 
+
 are set to 0.
 
 ### For flux (surface) extraction
