@@ -1,4 +1,4 @@
-Once you have Chombo and GRChombo compiled and working, you can then compile GRChomboFixedBackground (note that this uses the tools of both Chombo and GRChombo, it doesn't duplicate them, so you do need to download and compile both codes beforehand).
+Once you have Chombo and GRChombo compiled and working, you can then compile GRChomboFixedBackground (note that this uses the tools of both Chombo and GRChombo, it doesn't duplicate them, so you do need to download and compile both codes beforehand). Head over to the GRChombo wow for detailed instructions on [Chombo compilation](https://github.com/GRChombo/GRChombo/wiki/Compiling-Chombo).
 
 Clone the GRChomboFixedBackground repository locally using
 
