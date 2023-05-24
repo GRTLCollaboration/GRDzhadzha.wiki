@@ -73,5 +73,20 @@ For more information on GRChombo's implementation of the Berger-Rigoutsos AMR al
 * `bh_spin` is the BH spin in the case of a Kerr metric.
 
 ## Diagnostic extraction parameters
+It can be useful to calculate the integrals of certain quantities in a given volume (e.g. energy density) 
+or over a surface (energy and linear/angular momentum fluxes).
+It is possible to calculate these quantities while the code is running and store their values in small data files at every corse time step. To do so one needs to first set the parameter `activate_extraction` = 1, set to 0 if you do not wish the integrals to be computed while running your simulations (this can also be done in post-processing).
 
-See the guidance at [[Extraction and integration | Extraction and integration]].
+# For volume integrals
+The extraction parameters smaller than 
+* `inner_r`
+and larger than 
+* `outer_r` 
+are set to 0.
+
+# For flux (surface) extraction
+* `num_extraction_radii` is the number of different radii at which you wish the surface integral to be calculated
+* `extraction_levels` = 0 0 are the grid levels, at which the surface integrals are computed
+* `extraction_radii` the default is set to `inner_r` and `outer_r`
+
+See the guidance at [[Extraction and integration | Extraction and integration]] for more details on the integrated variables and how to change those, depending on your problem.
