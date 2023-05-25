@@ -15,4 +15,4 @@ We would be grateful if, when using GRChomboFixedBackground, you cited our work.
 }
 ```
 
-Other papers using the code, which may be relevant to cite, can be found in [[Examples | Examples]]
+Other papers using the code, which may be relevant to cite, can be found in [[Existing examples | Existing examples]]
