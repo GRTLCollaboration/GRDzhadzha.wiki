@@ -9,3 +9,4 @@ The integration variables can be changed in the [FluxExtraction.hpp](Examples/Bo
 
 ## For the volume integrals
 
+The volume integrals are calculated in the main .cpp file for the specific example in specificPostTimeStep(). This is where one could change the variables for integration. Note that, in addition, you need to make sure that these variables are set to 0 in-/outside your chosen radii (this is done in ExcisionDiagnostics.hpp).
