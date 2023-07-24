@@ -1,4 +1,4 @@
-GRChomboFixedBackground uses a lot of the features and [capabilities of GRChombo](https://github.com/GRChombo/GRChombo/wiki/Capabilities), but does not make use of its full NR capabilities. Instead it evolves a matter field on a static background metric.
+GRChomboFixedBackground uses a lot of the features and follows a similar design philosophy to [GRChombo](https://github.com/GRChombo/GRChombo/wiki). The key difference is that the matter content is evolved on a background which has an analytic form, rather than one that evolves dynamically. This assumes that the backreaction of the matter onto the metric is negligible, which is a good assumption when its energy density is small compared to the typical energy scales of the curvature of the spacetime. A common example is evolving a scalar field on a fixed Schwarzschild black hole background.
 
 ## Current key features in the public code
 
