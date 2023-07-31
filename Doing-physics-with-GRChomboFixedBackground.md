@@ -9,7 +9,7 @@ This section contains the following:
 1. A description of the existing examples
   * [[Existing examples | Existing examples]]
 
-2. A guide to the parameters available in the binary black hole example
+2. A guide to the parameters specific to the fixed background code
   * [[Guide to parameters | Guide to parameters]]
 
 3. A more detailed description of the extraction and integration of diagnostic variables
@@ -17,6 +17,5 @@ This section contains the following:
 
 4. A description of how to make a new Example and/or Source code
   * [[Adding Examples|Adding Examples]]
-
 
 For some extra details and tips on updating your branches, optimisation and convergence testing, see the wiki on [Doing physics with GRChombo](https://github.com/GRChombo/GRChombo/wiki/Doing-physics-with-GRChombo).
