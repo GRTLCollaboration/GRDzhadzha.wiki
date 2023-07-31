@@ -13,15 +13,15 @@ Clone the GRChomboFixedBackground repository locally using
 
 If you plan to make significant changes to the code, we recommend you create your own fork, so that you can store your updates to the code. Please do not create branches in the GRChomboFixedBackground repository unless you have contacted us about an update.
 
-Set the shell environment variable `CHOMBO_HOME` as the path to the Chombo library. Usually the command for this is something like:
+You should have already set the shell environment variable `CHOMBO_HOME` as the path to the Chombo library using a command like:
 
     export CHOMBO_HOME=/path/to/Chombo/lib/
 
-and similarly you need to set the variable `GRCHOMBO_SOURCE` as the path to the GRChombo Source: 
+and now similarly you need to set the variable `GRCHOMBO_SOURCE` as the path to the GRChombo Source: 
 
     export GRCHOMBO_SOURCE=path/to/GRChombo/Source/
 
-This can also be added to the `.bashrc` or `.profile` file in your home directory so it is set automatically each time you login.
+This command can also be added to the `.bashrc` or `.profile` file in your home directory so it is set automatically each time you login.
 
 Go to `Examples/BoostedBHComplexScalar` and run
 
