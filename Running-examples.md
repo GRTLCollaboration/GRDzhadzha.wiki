@@ -24,7 +24,7 @@ However, usually on a cluster you are required to submit a batch job, so that th
 
     mpirun ./Main_BoostedBHScalar3d.Linux.64.mpiicpc.ifort.OPTHIGH.MPI.OPENMPCC.ex params.txt
 
-You may also need to reload the module files within the jobscript, depending on how your cluster works. The number of cores you need will depend on the job and the memory per core on your cluster. If you run out of memory, you may want to switch to using several OpenMP threads per task, rather than running a pure MPI job. You submit the job with a command which depends on the scheduler, again for example:
+You may also need to reload the module files within the jobscript, depending on how your cluster works. Some examples for systems we use can be found [here](https://github.com/GRChombo/GRChombo/wiki/Jobscript-tips-and-examples). The number of cores you need will depend on the job and the memory per core on your cluster. If you run out of memory, you may want to switch to using several OpenMP threads per task, rather than running a pure MPI job. You submit the job with a command which depends on the scheduler, again for example:
 
     bsub < jobscript.txt
 
