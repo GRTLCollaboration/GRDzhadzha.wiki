@@ -1,4 +1,6 @@
-We would be grateful if, when using GRChomboFixedBackground, you cited our work. This ensures that all our developers get credit for the code. The citation for the GRChombo JOSS paper has the following bibtex reference:
+We would be grateful if, when using GRChomboFixedBackground, you cited our work. This ensures that all our developers get credit for the code. 
+
+A reference for GRChomboFixedBackground will appear shortly - until then please use the citation for the GRChombo JOSS paper:
 
 ```
 @article{Andrade2021,
