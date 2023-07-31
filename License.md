@@ -1,6 +1,6 @@
-GRChombo is made publicly available under the 3 clause BSD license.
+GRChomboFixedBackground is made publicly available under the 3 clause BSD license.
 
-### Copyright 2018, GRChombo Collaboration
+### Copyright 2023, GRChombo Collaboration
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
 
