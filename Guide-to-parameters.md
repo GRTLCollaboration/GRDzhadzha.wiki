@@ -20,7 +20,7 @@ so that the tagged zones are not extended. This is because the fixed background 
 * `scalar_amplitude` is the initial the amplitude of the field
 * `bh_mass` is the mass parameter of the BH, $M$, usually set to 1.
 * `bh_velocity` in the case of a boosted BH, is the velocity of the boost, in units of c.
-* `bh_spin` is the BH spin parameter a in the case of a Kerr metric - the dimensionless spin is then a/M.
+* `bh_spin` is the BH spin parameter a in the case of a Kerr metric - the dimensionless spin is then $a/M$.
 
 ## Diagnostic extraction parameters
 * Set `activate_extraction` = 1 if you wish the integrals to be computed while running your simulations, 0 otherwise (this can also be done in post-processing).
