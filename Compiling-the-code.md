@@ -3,6 +3,7 @@
 ## Please note:
 **_This is not a standalone code_, and requires you to have Chombo and GRChombo compiled and working before compiling GRChomboFixedBackground! (This uses the tools of both Chombo and GRChombo and it doesn't duplicate them, so you do need to download and compile both codes beforehand). Head over to the GRChombo wiki for detailed instructions on [Compiling Chombo and GRChombo](https://github.com/GRChombo/GRChombo/wiki/Compiling-Chombo).**
 
+Once you have done that, come back here and do the following:
 
 ***
 
