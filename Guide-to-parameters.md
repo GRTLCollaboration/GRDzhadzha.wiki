@@ -1,16 +1,18 @@
-Although many of the parameters in the params.txt file are self explanatory and commented, this page aims to provide a comprehensive description of all the parameters that are specific to GRChomboFixedBackground.
+Although many of the parameters in the params.txt file are self explanatory and commented, this page aims to provide a description of the key parameters for GRChomboFixedBackground.
 
-The GRChombo parameter guide can be found [here](https://github.com/GRChombo/GRChombo/wiki/Guide-to-parameters).
+The GRChombo parameter guide can be found [here](https://github.com/GRChombo/GRChombo/wiki/Guide-to-parameters), which will cover the majority of the variables.
 
 # Guide to specific parameters
 
 For the purposes of this page, we will refer to the [params.txt](https://github.com/GRChombo/GRChomboFixedBackground/blob/main/Examples/KerrBHScalarField/params.txt) in the current Kerr black hole example.
 
-
 ## Important parameters for fixed backgrounds
 
+The most important parameters are the ones that control the regridding. If you want to fix the mesh hierarchy, you will need to set the regrid intervals to zero, i.e.
    * `regrid_interval   = 0   0   0   0   0   0`
+so that the regridding only happens for the initial data. Note that the default for
    * `tag_buffer_size = 0`
+so that the tagged zones are not extended. This is because the fixed background code tags square boxes, and we want their size to be specific.
 
 ## Initial Data parameters
 
