@@ -7,10 +7,6 @@ These variables are calculated and output throughout the simulations and can be 
 
 If the simulations are correct, the time-integrated quantities should agree.
 
-The conservation of linear momentum:
-
-
-![Momentum_conservation](https://github.com/GRChombo/GRChomboFixedBackground/assets/22348794/18aab578-8193-4c8f-b698-544d33050358)
 
 and of the energy:
 
