@@ -8,12 +8,14 @@ These variables are calculated and output throughout the simulations and can be 
 If the simulations are correct, the time-integrated quantities should agree.
 
 The conservation of linear momentum:
+
 ![Momentum_conservation](https://github.com/GRChombo/GRChomboFixedBackground/assets/22348794/18aab578-8193-4c8f-b698-544d33050358)
 
 and of the energy:
+
 ![Boost_energy_conservation](https://github.com/GRChombo/GRChomboFixedBackground/assets/22348794/444871b3-840a-411d-9168-915746bcc1bf)
 
-These were plotted using the script [BoostedBHComplexScalar/plot_conservation.py](https://github.com/GRChombo/GRChomboFixedBackground/blob/katy_amends/Examples/BoostedBHComplexScalar/plot_conservation.py)
+These were plotted using the script [plot_conservation.py](https://github.com/GRChombo/GRChomboFixedBackground/blob/katy_amends/Examples/BoostedBHComplexScalar/plot_conservation.py)
 and with the parameters as specified in the [params.txt](https://github.com/GRChombo/GRChomboFixedBackground/blob/katy_amends/Examples/BoostedBHComplexScalar/params.txt) file.
 
 Note that whilst energy is conserved due to the time symmetry of the metric, linear momentum is not because there is no translational symmetry of the metric in the x direction, this is why the latter component has an additional source term (that is in effect the dynamical friction).
