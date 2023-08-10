@@ -17,7 +17,7 @@ and of the energy:
 These were plotted using the script [plot_conservation.py](https://github.com/GRChombo/GRChomboFixedBackground/blob/katy_amends/Examples/BoostedBHComplexScalar/plot_conservation.py)
 and with the parameters as specified in the [params.txt](https://github.com/GRChombo/GRChomboFixedBackground/blob/katy_amends/Examples/BoostedBHComplexScalar/params.txt) file.
 
-Note that whilst energy is conserved due to the time symmetry of the metric, linear momentum is not because there is no translational symmetry of the metric in the x direction, this is why the latter component has an additional source term, ${\cal S}_x$ (that is in effect the dynamical friction).
+Note that whilst energy is conserved due to the time symmetry of the metric, linear momentum is not because there is no translational symmetry of the metric in the x direction, this is why the latter component has an additional source term, ${\cal S}_x$, (that is in effect the dynamical friction).
 
 # Fixed Kerr BH with a real scalar example
 
