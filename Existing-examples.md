@@ -14,8 +14,7 @@ and of the energy:
 
 ![Boost_energy_conservation](https://github.com/GRChombo/GRChomboFixedBackground/assets/22348794/444871b3-840a-411d-9168-915746bcc1bf)
 
-These were plotted using the script [plot_conservation.py](https://github.com/GRChombo/GRChomboFixedBackground/blob/katy_amends/Examples/BoostedBHComplexScalar/plot_conservation.py)
-and with the parameters as specified in the [params.txt](https://github.com/GRChombo/GRChomboFixedBackground/blob/katy_amends/Examples/BoostedBHComplexScalar/params.txt) file.
+These were plots were produced using the python script [plot_conservation.py](https://github.com/GRChombo/GRChomboFixedBackground/blob/katy_amends/Examples/BoostedBHComplexScalar/plot_conservation.py) in the example folder, for the code run with the parameters as specified in the [params.txt](https://github.com/GRChombo/GRChomboFixedBackground/Examples/BoostedBHComplexScalar/params.txt) file.
 
 Note that whilst energy is conserved due to the time symmetry of the metric, linear momentum is not because there is no translational symmetry of the metric in the x direction, this is why the latter component has an additional source term, ${\cal S}_x$, (that is in effect the dynamical friction).
 
@@ -25,7 +24,7 @@ The background is a stationary Kerr solution in Kerr Schild coordinates, and the
 
 It includes diagnostics that measure the fluxes of energy and angular momentum at a given radius that can be reconciled to the gain in energy and momentum of the spacetime. Since the background has symmetries in the time and angular directions, these are conserved in the matter sector, which provides a valuable check on the evolution.
 
-As it is set up, this example requires a higher resolution than the Boosted BH case, in order to achieve good agreement between the time integrated densities and fluxes. This is due to that fact that given the chosen initial data here, the scalar field quickly dissipates away. This means that one would require high resolution not only at the centre, near the BH, but also further away where some of the quantities are measured, and where in this case the gradients of the field would become large for a time. Below we show as an example, the conservation of energy in this case, given the set-up in the [params.txt](https://github.com/GRChombo/GRChomboFixedBackground/blob/katy_amends/Examples/KerrBHScalarField/params.txt) file, at three different resolutions:
+As it is set up, this example requires a higher resolution than the Boosted BH case, in order to achieve good agreement between the time integrated densities and fluxes. This is due to that fact that given the chosen initial data here, the scalar field quickly dissipates away. This means that one would require high resolution not only at the centre, near the BH, but also further away where some of the quantities are measured, and where in this case the gradients of the field would become large for a time. Below we show as an example, the conservation of energy in this case, given the set-up in the [params.txt](https://github.com/GRChombo/GRChomboFixedBackground/Examples/KerrBHScalarField/params.txt) file, at three different resolutions:
 
 * `Nx = Ny = 64` and `Nz=32`:
 
@@ -38,3 +37,5 @@ As it is set up, this example requires a higher resolution than the Boosted BH c
 * `Nx = Ny = 256` and `Nz=128`:
 
 ![Kerr_momentum_conservation_hr](https://github.com/GRChombo/GRChomboFixedBackground/assets/22348794/4a1bc5ba-c958-4327-b143-c650bff418ba)
+
+The python script to produce these plots is located in the [KerrBHScalarField](https://github.com/GRChombo/GRChomboFixedBackground/Examples/KerrBHScalarField) example folder.
