@@ -4,8 +4,7 @@ This is an example in which a complex scalar field evolves around a black hole t
 
 It includes diagnostics that measure the fluxes of energy and linear momentum at a given radius that can be reconciled to the dynamical friction effects and the gain in energy and momentum of the spacetime.
 These variables are calculated and output throughout the simulations and can be a very good consistency and resolution check.
-
-If the simulations are correct, the time-integrated quantities should agree.
+If the simulations are correct, the time-integrated quantities should agree, as shown in the plots below.
 
 The conservation of linear momentum:
 
