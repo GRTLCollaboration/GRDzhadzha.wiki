@@ -1,17 +1,17 @@
 
 ***
 ## Please note:
-**_This is not a standalone code_, and requires you to have Chombo and GRChombo compiled and working before compiling GRChomboFixedBackground! (This uses the tools of both Chombo and GRChombo and it doesn't duplicate them, so you do need to download and compile both codes beforehand). Head over to the GRChombo wiki for detailed instructions on [Compiling Chombo and GRChombo](https://github.com/GRChombo/GRChombo/wiki/Compiling-Chombo).**
+**_This is not a standalone code_, and requires you to have Chombo and GRChombo compiled and working before compiling GRDzhadzha! (This uses the tools of both Chombo and GRChombo and it doesn't duplicate them, so you do need to download and compile both codes beforehand). Head over to the GRChombo wiki for detailed instructions on [Compiling Chombo and GRChombo](https://github.com/GRChombo/GRChombo/wiki/Compiling-Chombo).**
 
 Once you have done that, come back here and do the following:
 
 ***
 
-Clone the GRChomboFixedBackground repository locally using
+Clone the GRDzhadzha repository locally using
 
-    git clone https://github.com/GRChombo/GRChomboFixedBackground.git
+    git clone https://github.com/GRChombo/GRDzhadzha.git
 
-If you plan to make significant changes to the code, we recommend you create your own fork, so that you can store your updates to the code. Please do not create branches in the GRChomboFixedBackground repository unless you have contacted us about an update.
+If you plan to make significant changes to the code, we recommend you create your own fork, so that you can store your updates to the code. Please do not create branches in the GRDzhadzha repository unless you have contacted us about an update.
 
 You should have already set the shell environment variable `CHOMBO_HOME` as the path to the Chombo library using a command like:
 
@@ -29,7 +29,7 @@ Go to `Examples/BoostedBHComplexScalar` and run
 
 This should compile without errors. See [GRChombo Compilation FAQ](https://github.com/GRChombo/GRChombo/wiki/Compilation-FAQ) for advice on common errors.
 
-If this example works, go to the base GRChomboFixedBackground directory and run
+If this example works, go to the base GRDzhadzha directory and run
 
     make test -j 8
 
