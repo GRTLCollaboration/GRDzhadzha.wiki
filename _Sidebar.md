@@ -16,7 +16,7 @@
   * [[Extraction and integration | Extraction and integration]]
   * [[Adding examples|Adding examples]]
 
-* [[Contributing to GRChomboFixedBackground | Contributing to GRChomboFixedBackground]]
+* [[Contributing to GRDzhadzha | Contributing to GRDzhadzha]]
 
 * [[Contact us | Contact us]]
 
