@@ -1,10 +1,10 @@
-Although many of the parameters in the params.txt file are self explanatory and commented, this page aims to provide a description of the key parameters for GRChomboFixedBackground.
+Although many of the parameters in the params.txt file are self explanatory and commented, this page aims to provide a description of the key parameters for GRDzhadzha.
 
 The GRChombo parameter guide can be found [here](https://github.com/GRChombo/GRChombo/wiki/Guide-to-parameters), which will cover the majority of the variables.
 
 # Guide to specific parameters
 
-For the purposes of this page, we will refer to the [params.txt](https://github.com/GRChombo/GRChomboFixedBackground/blob/main/Examples/KerrBHScalarField/params.txt) in the current Kerr black hole example.
+For the purposes of this page, we will refer to the [params.txt](https://github.com/GRChombo/GRDzhadzha/blob/main/Examples/KerrBHScalarField/params.txt) in the current Kerr black hole example.
 
 ## Important parameters for fixed backgrounds
 
