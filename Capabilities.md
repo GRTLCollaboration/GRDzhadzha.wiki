@@ -37,6 +37,6 @@ The following are things for which we know code exists in some form with some me
 
 * Massive vector (Proca) fields - The matter class for a massive vector field has been implemented in GRChomboFixedBackground. (GRChombo responsible members: T Helfer/K Clough)
 
-* Massive tensor fields - The matter class for a massive vector field has been implemented in GRChomboFixedBackground. (GRChombo responsible members: J Masden/J Aurrekoetxea/K Clough)
+* Massive tensor fields - The matter class for a massive vector field has been implemented in GRChomboFixedBackground. (GRChombo responsible members: J Marsden/J Aurrekoetxea/K Clough)
 
 * FLRW background - It should be straightforward to implement the FLRW metric with expansion driven by the average value of the energy density and pressure over the grid. This is not implemented yet but exists in our imagination :-) (GRChombo responsible members: J Aurrekoetxea/K Clough)
