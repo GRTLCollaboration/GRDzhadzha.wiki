@@ -10,7 +10,7 @@
   * [[Running examples | Running examples]]
   * [[Visualising outputs|Visualising outputs]]
 
-* [[Doing physics with GRChomboFixedBackground | Doing physics with GRChomboFixedBackground]]
+* [[Doing physics with GRDzhadzha | Doing physics with GRDzhadzha]]
   * [[Existing examples | Existing examples]]
   * [[Guide to parameters | Guide to parameters]]
   * [[Extraction and integration | Extraction and integration]]
