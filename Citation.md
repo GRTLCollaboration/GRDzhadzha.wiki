@@ -1,6 +1,6 @@
 We would be grateful if, when using GRDzhadzha, you cited our work. This ensures that all our developers get credit for the code. 
 
-The citation for the paper we have submitted for review in JOSS is:
+The citation for the GRDzhadzha paper we have submitted for review in JOSS is:
 
 ```
 @article{Aurrekoetxea:2023fhl,
