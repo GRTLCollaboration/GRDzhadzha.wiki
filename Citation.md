@@ -1,6 +1,20 @@
 We would be grateful if, when using GRDzhadzha, you cited our work. This ensures that all our developers get credit for the code. 
 
-A reference for GRDzhadzha will appear shortly - until then please use the citation for the GRChombo JOSS paper:
+The citation for the paper we have submitted for review in JOSS is:
+
+```
+@article{Aurrekoetxea:2023fhl,
+    author = "Aurrekoetxea, Josu C. and Bamber, Jamie and Brady, Sam E. and Clough, Katy and Helfer, Thomas and Marsden, James and Traykova, Dina and Wang, Zipeng",
+    title = "{GRDzhadzha: A code for evolving relativistic matter on analytic metric backgrounds}",
+    eprint = "2308.08299",
+    archivePrefix = "arXiv",
+    primaryClass = "gr-qc",
+    month = "8",
+    year = "2023"
+}
+```
+
+The bibtex reference for the published GRChombo JOSS paper is:
 
 ```
 @article{Andrade2021,
